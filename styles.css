@@ -1,0 +1,163 @@
+/* 基本的样式重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #1e1e1e;
+    color: #fff;
+}
+
+/* 头部 */
+header {
+    background-color: #212121;
+    padding: 1rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo img {
+    width: 120px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #f0f0f0;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #00b0ff;
+}
+
+/* 主视觉区域 */
+#hero {
+    text-align: center;
+    background: url('airport-background.jpg') no-repeat center center/cover;
+    padding: 5rem 2rem;
+}
+
+#hero h1 {
+    font-size: 3rem;
+    color: #fff;
+}
+
+#hero .cta-button {
+    padding: 0.75rem 2rem;
+    background-color: #00b0ff;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+#hero .cta-button:hover {
+    background-color: #0091c1;
+}
+
+/* 特点 */
+#features {
+    padding: 3rem 1rem;
+    display: flex;
+    justify-content: space-around;
+    gap: 2rem;
+    background-color: #121212;
+}
+
+.feature-item {
+    text-align: center;
+}
+
+.feature-item img {
+    width: 50px;
+    margin-bottom: 1rem;
+}
+
+/* 定价 */
+#pricing {
+    padding: 3rem 1rem;
+    display: flex;
+    justify-content: space-around;
+    gap: 2rem;
+    background-color: #1e1e1e;
+}
+
+.pricing-card {
+    background-color: #333;
+    padding: 1.5rem;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+}
+
+.pricing-card h3 {
+    font-size: 2rem;
+    color: #00b0ff;
+}
+
+.pricing-card p {
+    font-size: 1.5rem;
+    margin: 1rem 0;
+}
+
+.pricing-card ul {
+    list-style: none;
+    margin-bottom: 1rem;
+}
+
+.pricing-card a {
+    display: inline-block;
+    padding: 0.5rem 2rem;
+    background-color: #00b0ff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+.pricing-card a:hover {
+    background-color: #0091c1;
+}
+
+/* 联系表单 */
+#contact {
+    padding: 3rem 1rem;
+    background-color: #212121;
+    text-align: center;
+}
+
+#contact input,
+#contact textarea {
+    width: 80%;
+    padding: 0.75rem;
+    margin: 1rem 0;
+    border-radius: 5px;
+    border: none;
+    background-color: #333;
+    color: #fff;
+}
+
+#contact button {
+    padding: 0.75rem 2rem;
+    background-color: #00b0ff;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #121212;
+}
